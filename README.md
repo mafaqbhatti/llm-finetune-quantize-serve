@@ -1,9 +1,9 @@
 # Fine-Tune and Serve Your Own LLM
 
-[![CI/CD Pipeline](https://github.com/iitking/Fine-tune-and-serve-your-own-LLM/actions/workflows/ci.yml/badge.svg)](https://github.com/iitking/Fine-tune-and-serve-your-own-LLM/actions)
+[![CI/CD Pipeline](https://github.com/mafaqbhatti/llm-finetune-quantize-serve/actions/workflows/ci.yml/badge.svg)](https://github.com/mafaqbhatti/llm-finetune-quantize-serve/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
-[![Stars](https://img.shields.io/github/stars/iitking/Fine-tune-and-serve-your-own-LLM?style=flat&color=yellow)](https://github.com/iitking/Fine-tune-and-serve-your-own-LLM/stargazers)
+[![Stars](https://img.shields.io/github/stars/mafaqbhatti/llm-finetune-quantize-serve?style=flat&color=yellow)](https://github.com/mafaqbhatti/llm-finetune-quantize-serve/stargazers)
 
 An end-to-end pipeline for fine-tuning an open-source LLM on custom data, aligning it with DPO, quantizing it, and serving it behind an OpenAI-compatible API — all runnable locally without a GPU.
 
@@ -67,8 +67,8 @@ flowchart TD
 The repo ships a mock inference engine so you can run and test everything locally.
 
 ```bash
-git clone https://github.com/iitking/Fine-tune-and-serve-your-own-LLM.git
-cd Fine-tune-and-serve-your-own-LLM
+git clone https://github.com/mafaqbhatti/llm-finetune-quantize-serve.git
+cd llm-finetune-quantize-serve
 cp .env.example .env
 
 python3 -m venv .venv && source .venv/bin/activate
@@ -220,22 +220,19 @@ bash src/serve/vllm_server.sh
 
 <div align="center">
 
-<a href="https://github.com/iitking">
-  <img src="https://github.com/iitking.png" width="100" height="100" style="border-radius:50%" alt="Nivesh Kumar Meena" />
+<a href="https://github.com/mafaqbhatti">
+  <img src="https://github.com/mafaqbhatti.png" width="100" height="100" style="border-radius:50%" alt="mafaqbhatti" />
 </a>
 
-### **Nivesh Kumar Meena**
+### **mafaqbhatti**
 
-**AI/ML Engineer** | B.Tech Electrical Engineering, **IIT Roorkee**
-
-<a href="https://www.linkedin.com/in/nivesh-kumar-meena-a31465221/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/iitking"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:niveshkr149@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/mafaqbhatti"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:mafaqbhatti24@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
 <div align="center">
-  <sub>MIT License · © 2026 Nivesh Kumar Meena</sub>
+  <sub>MIT License · © 2026 mafaqbhatti</sub>
 </div>
