@@ -1,0 +1,8 @@
+# Binary assets: never apply end-of-line conversion (protects PDFs/images from
+# CRLF mangling when core.autocrlf is enabled on Windows).
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
